@@ -5,21 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
 
+    {% if page.url == '/' %}{% include old-section-links.html %}{% endif %}
     {% seo %}
     {% include head-custom.html %}
   </head>
 
   <body>
+    <a class="skip-link" href="#main_content">Skip to content</a>
     <div id="header_wrap" class="outer">
       <header class="inner site-header">
         <div class="header-text">
-          <h1 id="project_title">
+          {% if page.url == '/' %}{% assign title_tag = 'h1' %}{% else %}{% assign title_tag = 'div' %}{% endif %}
+          <{{ title_tag }} id="project_title">
             <a href="{{ '/' | relative_url }}">{{ site.title | default: site.github.repository_name }}</a>
-          </h1>
-          <h2 id="project_tagline">{{ site.description | default: site.github.project_tagline }}</h2>
+          </{{ title_tag }}>
+          <p id="project_tagline">{{ site.description | default: site.github.project_tagline }}</p>
         </div>
         <img src="{{ '/photo.webp' | relative_url }}" alt="Portrait of Joshua Passmore" width="128" height="128" class="header-portrait" decoding="async" fetchpriority="high">
       </header>
+      {% include navigation.html %}
     </div>
 
     <div id="main_content_wrap" class="outer">

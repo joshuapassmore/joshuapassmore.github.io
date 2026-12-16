@@ -1,0 +1,25 @@
+<script>
+  // Forward bookmarks from the original single-page site.
+  (() => {
+    const sections = {
+      '#education': 'education/',
+      '#work-history': 'work-history/',
+      '#teaching-experience': 'teaching/',
+      '#leadership-and-service': 'leadership-and-service/',
+      '#awards-and-bursaries': 'awards-and-bursaries/',
+      '#posts': 'blog/',
+      '#presentations-conferences-workshops-seminars-etc': 'research/#presentations'
+    };
+    const research = [
+      '#research-projects', '#research-groups', '#publications-and-theses',
+      '#presentations', '#2026', '#2025', '#2024', '#2023', '#earlier-presentations'
+    ];
+    function followBookmark() {
+      const hash = window.location.hash;
+      const path = research.includes(hash) ? 'research/' + hash : sections[hash];
+      if (path) window.location.replace({{ '/' | relative_url | jsonify }} + path);
+    }
+    followBookmark();
+    window.addEventListener('hashchange', followBookmark);
+  })();
+</script>

@@ -18,6 +18,14 @@ Open `http://localhost:4000` in a browser.
 GitHub Pages builds and deploys changes to `main` automatically. The site URL
 is set in `_config.yml`.
 
+## Pages and navigation
+
+The introduction is in `index.md`. Each section has its own Markdown file at
+the repository root. The shared menu uses `nav_order` to order the pages and
+displays `nav_title` when set, falling back to the page title. Keep each
+`permalink` stable so that bookmarks continue to work. The homepage forwards
+old section links using `_includes/old-section-links.html`.
+
 ## Posts and PDFs
 
 Create posts in `_posts` using a `YYYY-MM-DD-title.md` filename and front matter:
@@ -30,14 +38,14 @@ date: 2026-09-15
 ---
 ```
 
-The homepage lists the five most recent published posts. Future-dated posts
+The [blog](https://joshuapassmore.github.io/blog/) lists all published posts, newest first. Future-dated posts
 appear only after a build on or after their publication date, in the site's
 `Africa/Johannesburg` timezone.
 
-Upload PDFs to `assets/` and link to them from a page or post, for example:
+Upload PDFs to `files/` and link to them from a page or post, for example:
 
 ```liquid
-[MSc thesis (PDF)]({{ '/assets/msc-thesis.pdf' | relative_url }})
+[MSc thesis (PDF)]({{ '/files/MSc_thesis.pdf' | relative_url }})
 ```
 
 ## Mathematics
