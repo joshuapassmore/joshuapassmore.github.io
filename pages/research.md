@@ -50,7 +50,7 @@ permalink: /research/
 - **06 December:** *The localic Kuratowski-Mrówka theorem*, South African Mathematical Society (SAMS) Congress, University of Pretoria. [Slides (PDF)]({{ '/files/2024-12-sams-kuratowski-mrowka-slides.pdf' | relative_url }}).
 - **08 November:** *The Kuratowski-Mrówka theorem for frames and locales* [Abstract (PDF)]({{ '/files/2024-11-kuratowski-mrowka-for-frames-and-locales-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
 - **21 September:** *A first introduction to pointfree topology*, Analysis and Differential Equations with Applications Conference, University of KwaZulu-Natal. [Slides (PDF)]({{ '/files/2024-09-adeans-introduction-to-pointfree-topology-slides.pdf' | relative_url }}).
-- **07 June:** *Adjoint functors and the adjunction between spaces and locales* [Abstract (PDF)]({{ '/files/2024-06-adjoint-functors-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
+- **07 June:** *Adjoint functors and the adjunction between spaces and locales* [Abstract (PDF)]({{ '/files/2024-06-adjoint-functors-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar. [Seminar notes (PDF)]({{ '/files/2024-06-adjoint-functors-notes.pdf' | relative_url }}).
 
 ### 2023
 
