@@ -2,7 +2,7 @@
 layout: page
 title: Blog
 permalink: /blog/
-nav_order: 8
+nav_order: 2
 ---
 
 {% if site.posts.size > 0 %}

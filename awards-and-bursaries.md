@@ -2,8 +2,7 @@
 layout: page
 title: Awards and Bursaries
 permalink: /awards-and-bursaries/
-nav_order: 7
-nav_title: "Awards & Bursaries"
+nav_order: 8
 ---
 
 - **2023 – 2025:** Topology for Tomorrow bursary for the MSc in Mathematical Science, UWC.

@@ -2,8 +2,7 @@
 layout: page
 title: Leadership and Service
 permalink: /leadership-and-service/
-nav_order: 6
-nav_title: "Leadership & Service"
+nav_order: 7
 ---
 
 - **February - July 2026:** Lead Teaching Assistant for the Biomathematics Honours Programme at AIMS South Africa.

@@ -2,7 +2,7 @@
 layout: page
 title: Work History
 permalink: /work-history/
-nav_order: 4
+nav_order: 6
 ---
 
 - **October 2026 – present:** Lecturer in Mathematics, Sol Plaatje University.

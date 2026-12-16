@@ -2,7 +2,7 @@
 layout: page
 title: Education
 permalink: /education/
-nav_order: 2
+nav_order: 5
 ---
 
 - **February 2026 – present:** PhD in progress, UWC. Research topic: *$C$-ideals, freely generated frames, and compactness*. (Supervised by David Holgate and Mark Sioen.)
