@@ -37,24 +37,24 @@ permalink: /research/
 
 ### 2025
 
-- **09 September:** *The Knaster-Tarski fixpoint theorem and its applications in set theory*, Departmental Seminar, UWC.
+- **09 September:** *The Knaster-Tarski fixpoint theorem and its applications in set theory*, Departmental Seminar, UWC. [Seminar notes (PDF)]({{ '/files/2025-09-uwc-knaster-tarski-notes.pdf' | relative_url }}).
 - **15 August:** *Ideals and coherent frames: how ideals can be used to generate frames* [Abstract (PDF)]({{ '/files/2025-08-ideals-and-coherent-frames-abstract.pdf' | relative_url }}), UJ Category Theory Seminar.
-- **14 August:** *Ideals and coherent frames: how ideals can be used to generate frames* [Abstract (PDF)]({{ '/files/2025-08-ideals-and-coherent-frames-abstract.pdf' | relative_url }}), Wits Category Theory Seminar.
+- **14 August:** *Ideals and coherent frames: how ideals can be used to generate frames* [Abstract (PDF)]({{ '/files/2025-08-ideals-and-coherent-frames-abstract.pdf' | relative_url }}), Wits Category Theory Seminar. [Slides (PDF)]({{ '/files/2025-08-wits-ideals-and-coherent-frames-slides.pdf' | relative_url }}).
 - **13 June:** *Ideals and ideal lattices* [Abstract (PDF)]({{ '/files/2025-06-ideals-and-ideal-lattices-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
 - **21 February:** *Nuclei and sublocales* [Abstract (PDF)]({{ '/files/2025-02-nuclei-and-sublocales-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
 - **14 February:** *Ideals and filters in lattices*, Topology for Tomorrow seminar.
 
 ### 2024
 
-- **12 December:** *The localic Kuratowski-Mrówka theorem*, Brümmer 90 Conference, UCT.
-- **06 December:** *The localic Kuratowski-Mrówka theorem*, South African Mathematical Society (SAMS) Congress, University of Pretoria.
+- **12 December:** *The localic Kuratowski-Mrówka theorem*, Brümmer 90 Conference, UCT. [Slides (PDF)]({{ '/files/2024-12-brummer-localic-kuratowski-mrowka-slides.pdf' | relative_url }}).
+- **06 December:** *The localic Kuratowski-Mrówka theorem*, South African Mathematical Society (SAMS) Congress, University of Pretoria. [Slides (PDF)]({{ '/files/2024-12-sams-kuratowski-mrowka-slides.pdf' | relative_url }}).
 - **08 November:** *The Kuratowski-Mrówka theorem for frames and locales* [Abstract (PDF)]({{ '/files/2024-11-kuratowski-mrowka-for-frames-and-locales-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
-- **21 September:** *A first introduction to pointfree topology*, Analysis and Differential Equations with Applications Conference, University of KwaZulu-Natal.
+- **21 September:** *A first introduction to pointfree topology*, Analysis and Differential Equations with Applications Conference, University of KwaZulu-Natal. [Slides (PDF)]({{ '/files/2024-09-adeans-introduction-to-pointfree-topology-slides.pdf' | relative_url }}).
 - **07 June:** *Adjoint functors and the adjunction between spaces and locales* [Abstract (PDF)]({{ '/files/2024-06-adjoint-functors-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
 
 ### 2023
 
-- **06 December:** *Freely generated frames, compactness and the strong Hausdorff property for locales* [Abstract (PDF)]({{ '/files/2023-12-sams-freely-generated-frames-abstract.pdf' | relative_url }}), SAMS Congress, University of Johannesburg.
+- **06 December:** *Freely generated frames, compactness and the strong Hausdorff property for locales* [Abstract (PDF)]({{ '/files/2023-12-sams-freely-generated-frames-abstract.pdf' | relative_url }}), SAMS Congress, University of Johannesburg. [Slides (PDF)]({{ '/files/2023-12-sams-freely-generated-frames-slides.pdf' | relative_url }}).
 - **20 October:** *Sites, $C$-ideals and freely generated frames* [Abstract (PDF)]({{ '/files/2023-10-sites-and-c-ideals-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
 - **30 August:** *Sublocales of open-set lattices* [Abstract (PDF)]({{ '/files/2023-08-sublocales-of-open-set-lattices-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
 - **16 June:** *From subspaces to sublocales* [Abstract (PDF)]({{ '/files/2023-06-from-subspaces-to-sublocales-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
