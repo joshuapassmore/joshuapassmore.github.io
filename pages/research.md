@@ -62,5 +62,5 @@ permalink: /research/
 
 ### Earlier presentations
 
-- **26 October 2022:** *Frames and ideals in pointfree topology*, Honours presentation, UWC.
-- **09 November 2020:** *Exploring the shores of the general relativistic ocean*, third-year physics project presentation, UCT.
+- **26 October 2022:** *Frames and ideals in pointfree topology*, Honours presentation, UWC. [Slides (PDF)]({{ '/files/2022-10-uwc-frames-and-ideals-slides.pdf' | relative_url }}).
+- **09 November 2020:** *Exploring the shores of the general relativistic ocean*, third-year physics project presentation, UCT. [Slide (PDF)]({{ '/files/2020-11-uct-general-relativity-slide.pdf' | relative_url }}).
