@@ -30,10 +30,10 @@ permalink: /research/
 
 ### 2026
 
-- **09 December:** *An algebraic approach to compactness*, Workshop on Topology and Topological Groups [(WTTG2026)](https://sites.google.com/site/topolalgeb/home/conferences/wttg-2026), hosted at AIMS SA (Muizenberg)
+- **09 December:** *An algebraic approach to compactness*, Workshop on Topology and Topological Groups [(WTTG2026)](https://sites.google.com/site/topolalgeb/home/conferences/wttg-2026), hosted at AIMS SA (Muizenberg). [Slides (PDF)]({{ '/files/2026-12-wttg-algebraic-approach-to-compactness-slides.pdf' | relative_url }}).
 - **04 September:** *Binary coproducts of frames* [Abstract (PDF)]({{ '/files/2026-09-binary-coproducts-of-frames-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
 - **28 July:** *Revisiting the localic Kuratowski-Mrówka theorem* [Abstract (PDF)]({{ '/files/2026-07-tacl-localic-kuratowski-mrowka-abstract.pdf' | relative_url }}), Topology, Algebra, and Categories in Logic [(TACL)](https://iphils.uj.edu.pl/tacl/) Summer School and Conference, Kraków, Poland. [Slides (PDF)]({{ '/files/TACL_2026_slides.pdf' | relative_url }}).
-- **21 February:** *A Bourbaki-style proof of Tychonoff's theorem*, Topology for Tomorrow workshop, AIMS South Africa.
+- **21 February:** *A Bourbaki-style proof of Tychonoff's theorem*, Topology for Tomorrow workshop, AIMS South Africa. [Workshop notes (PDF)]({{ '/files/2026-02-t4t-tychonoff-workshop-notes.pdf' | relative_url }}).
 
 ### 2025
 
