@@ -2,7 +2,6 @@
 layout: page
 title: Research
 permalink: /research/
-nav_order: 3
 ---
 
 [Projects](#research-projects) · [Groups](#research-groups) · [Publications and Theses](#publications-and-theses) · [Presentations](#presentations)

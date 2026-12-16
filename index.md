@@ -1,8 +1,6 @@
 ---
 layout: default
 description: Mathematics and Academia
-nav_title: Home
-nav_order: 1
 ---
 Hello! I'm **Josh** (he/him), a Lecturer in Mathematics within the Department of Mathematical Sciences at [Sol Plaatje University (SPU)](https://www.spu.ac.za), and a pure mathematics PhD candidate at the [University of the Western Cape (UWC)](https://www.uwc.ac.za/).
 

@@ -1,25 +1,29 @@
 <nav class="site-nav" aria-label="Main">
   <button type="button" aria-expanded="false" aria-controls="site-links" hidden>Menu</button>
   <ul id="site-links">
-    {% assign nav_pages = site.pages | where_exp: "item", "item.nav_order" | sort: "nav_order" %}
-    {% for item in nav_pages %}
+    {%- for item in site.data.navigation %}
       <li>
-        <a href="{{ item.url | relative_url }}"{% if item.url == page.url %} aria-current="page"{% elsif item.url == '/blog/' and page.layout == 'post' %} aria-current="location"{% endif %}>{{ item.nav_title | default: item.title | escape }}</a>
+        <a href="{{ item.url | relative_url }}"
+          {%- if page.url == item.url %} aria-current="page"
+          {%- elsif page.layout == 'post' and item.url == '/blog/' %} aria-current="location"
+          {%- endif %}>{{ item.label | escape }}</a>
       </li>
-    {% endfor %}
+    {%- endfor %}
   </ul>
 </nav>
 <script>
-  // Without JavaScript, the full list stays visible at every screen size.
+  // Leave the links visible when JavaScript is unavailable.
   (() => {
     const nav = document.querySelector('.site-nav');
     const button = nav.querySelector('button');
+    const isOpen = () => button.getAttribute('aria-expanded') === 'true';
+
     button.hidden = false;
     button.addEventListener('click', () => {
-      button.setAttribute('aria-expanded', button.getAttribute('aria-expanded') !== 'true');
+      button.setAttribute('aria-expanded', !isOpen());
     });
     nav.addEventListener('keydown', event => {
-      if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+      if (event.key === 'Escape' && isOpen()) {
         button.setAttribute('aria-expanded', 'false');
         button.focus();
       }

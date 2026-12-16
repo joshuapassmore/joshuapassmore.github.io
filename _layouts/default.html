@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.lang }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-
-    {% if page.url == '/' %}{% include old-section-links.html %}{% endif %}
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.github.build_revision }}">
+    {% if page.url == '/' %}
+      {% include old-section-links.html %}
+    {% endif %}
     {% seo %}
     {% include head-custom.html %}
   </head>
@@ -15,13 +16,16 @@
     <div id="header_wrap" class="outer">
       <header class="inner site-header">
         <div class="header-text">
-          {% if page.url == '/' %}{% assign title_tag = 'h1' %}{% else %}{% assign title_tag = 'div' %}{% endif %}
+          {% assign title_tag = 'div' %}
+          {% if page.url == '/' %}{% assign title_tag = 'h1' %}{% endif %}
           <{{ title_tag }} id="project_title">
-            <a href="{{ '/' | relative_url }}">{{ site.title | default: site.github.repository_name }}</a>
+            <a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
           </{{ title_tag }}>
-          <p id="project_tagline">{{ site.description | default: site.github.project_tagline }}</p>
+          <p id="project_tagline">{{ site.description | escape }}</p>
         </div>
-        <img src="{{ '/photo.webp' | relative_url }}" alt="Portrait of Joshua Passmore" width="128" height="128" class="header-portrait" decoding="async" fetchpriority="high">
+        <img class="header-portrait" src="{{ '/photo.webp' | relative_url }}"
+             alt="Portrait of {{ site.author | escape }}" width="128" height="128"
+             decoding="async" fetchpriority="high">
       </header>
       {% include navigation.html %}
     </div>
@@ -34,8 +38,9 @@
 
     <div id="footer_wrap" class="outer">
       <footer class="inner">
-        <p>If you feel like getting in touch, then contact me via joshuapassmore[at]me[dot]com :-)</p>
-        <p>&copy; {{ 'now' | date: "%Y" }} {{ site.author }}<br>
+        <p>If you feel like getting in touch, then contact me via {{ site.contact | escape }} :-)</p>
+        <p>
+          &copy; {{ site.time | date: "%Y" }} {{ site.author | escape }}<br>
           <small>Website last updated: <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%-d %B %Y at %H:%M" }} SAST</time></small>
         </p>
       </footer>

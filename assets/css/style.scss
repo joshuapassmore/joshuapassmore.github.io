@@ -3,6 +3,11 @@
 
 @import "{{ site.theme }}";
 
+$content-width: 760px;
+$gutter: 20px;
+$menu-divider: #45494e;
+
+// Page layout and keyboard access
 body {
   display: flex;
   flex-direction: column;
@@ -11,9 +16,8 @@ body {
 
 .inner {
   min-width: 0;
-  max-width: 760px;
-  padding-left: 20px;
-  padding-right: 20px;
+  max-width: $content-width;
+  padding: 20px $gutter;
 }
 
 .skip-link {
@@ -29,6 +33,7 @@ body {
   top: 12px;
 }
 
+// Name, tagline and portrait
 #project_title {
   font-family: 'Lucida Grande', Calibri, Helvetica, Arial, sans-serif;
   letter-spacing: -1px;
@@ -51,7 +56,7 @@ body {
 }
 
 #header_wrap .site-header {
-  padding: 32px 20px;
+  padding: 32px $gutter;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -65,7 +70,7 @@ body {
 
 .header-portrait {
   display: block;
-  flex: 0 0 128px;
+  flex: none;
   width: 128px;
   height: 128px;
   box-sizing: border-box;
@@ -78,10 +83,11 @@ body {
   object-position: 50% 45%;
 }
 
+// Main menu
 .site-nav {
-  padding: 0 20px;
+  padding: 0 $gutter;
   background: #23272c;
-  border-top: 1px solid #45494e;
+  border-top: 1px solid $menu-divider;
 }
 
 .site-nav button {
@@ -110,22 +116,23 @@ body {
 
 .site-nav a[aria-current] {
   color: #9dd5ff;
-  border-color: currentColor;
+  border-bottom-color: currentColor;
 }
 
+// Page content
 #main_content_wrap {
   flex: 1;
 }
 
 #main_content {
-  padding-top: 26px;
-  padding-bottom: 36px;
+  padding: 26px $gutter 36px;
   font-size: 17px;
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
 
-#main_content a, .skip-link {
+#main_content a,
+.skip-link {
   color: #075eac;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -143,6 +150,7 @@ body {
   display: inline-block;
 }
 
+// Blog index and individual posts
 .post-list {
   padding: 0;
   list-style: none;
@@ -169,13 +177,14 @@ body {
   margin-top: -0.75rem;
 }
 
+// Responsive layout
 @media screen and (max-width: 960px) {
   .site-nav button:not([hidden]) {
     display: flex;
     align-items: center;
     justify-content: space-between;
     width: 100%;
-    max-width: 760px;
+    max-width: $content-width;
     margin: 0 auto;
     padding: 12px 0;
     border: 0;
@@ -208,18 +217,17 @@ body {
   #site-links {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    max-width: 760px;
+    max-width: $content-width;
     padding-bottom: 8px;
   }
 
   .site-nav a {
     padding: 10px 0;
     border-bottom: 0;
-    border-top: 1px solid #45494e;
+    border-top: 1px solid $menu-divider;
   }
 
   .site-nav a[aria-current] {
-    border-color: #45494e;
     text-decoration: underline;
   }
 }
@@ -227,11 +235,10 @@ body {
 @media screen and (max-width: 600px) {
   #header_wrap .site-header {
     gap: 12px;
-    padding: 22px 20px;
+    padding: 22px $gutter;
   }
 
   .header-portrait {
-    flex-basis: 76px;
     width: 76px;
     height: 76px;
   }
@@ -253,11 +260,11 @@ body {
 }
 
 @media screen and (max-width: 390px) {
-  #site-links {
-    grid-template-columns: 1fr;
-  }
-
   #project_title {
     font-size: 23px;
+  }
+
+  #site-links {
+    grid-template-columns: 1fr;
   }
 }

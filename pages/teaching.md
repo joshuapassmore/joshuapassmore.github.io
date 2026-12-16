@@ -2,8 +2,6 @@
 layout: page
 title: Teaching Experience
 permalink: /teaching/
-nav_order: 4
-nav_title: "Teaching"
 ---
 
 At [AIMS SA](https://aims.ac.za), I worked as a TA on the following courses:

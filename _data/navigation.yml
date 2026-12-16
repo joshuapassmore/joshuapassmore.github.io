@@ -1,0 +1,17 @@
+# The order here is the order in both the desktop and mobile menus.
+- label: Home
+  url: /
+- label: Blog
+  url: /blog/
+- label: Research
+  url: /research/
+- label: Teaching
+  url: /teaching/
+- label: Education
+  url: /education/
+- label: Work History
+  url: /work-history/
+- label: Leadership & Service
+  url: /leadership-and-service/
+- label: Awards & Bursaries
+  url: /awards-and-bursaries/

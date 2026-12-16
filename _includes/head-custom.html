@@ -4,13 +4,17 @@
 <meta name="theme-color" content="#0b4689">
 
 {% comment %}
-  Detect mathematics in rendered content and headings, including content from
-  layouts and includes. Prefer harmless false positives to missing equations.
-  math: true can force loading for pages that insert mathematics with JavaScript.
+  Load MathJax only for pages with mathematical content, including encoded
+  delimiters and MathML. Use math: true for dynamically inserted equations.
 {% endcomment %}
-{% capture math_content %}{{ content }} {{ site.title }} {{ site.description }} {{ page.title }} {{ page.description }}{% endcapture %}
-{% assign math_content = math_content | downcase %}
-{% if page.math == true or site.math == true or math_content contains '$' or math_content contains '\' or math_content contains '<math' or math_content contains 'math/tex' or math_content contains '&#' or math_content contains '&dollar;' or math_content contains '&bsol;' %}
+{% capture text %}
+  {{ content }} {{ site.title }} {{ site.description }} {{ page.title }} {{ page.description }}
+{% endcapture %}
+{% assign text = text | downcase %}
+{% if page.math == true or site.math == true
+   or text contains '$' or text contains '\'
+   or text contains '<math' or text contains 'math/tex'
+   or text contains '&#' or text contains '&dollar;' or text contains '&bsol;' %}
 <script>
   window.MathJax = {
     tex: {

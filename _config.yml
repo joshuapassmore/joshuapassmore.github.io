@@ -1,7 +1,7 @@
 title: Joshua Passmore
 description: Mathematician researching pointfree topology
 author: Joshua Passmore
-email: joshuapassmore@me.com
+contact: "joshuapassmore[at]me[dot]com"
 lang: en-ZA
 timezone: Africa/Johannesburg
 url: https://joshuapassmore.github.io
@@ -16,6 +16,9 @@ plugins:
 markdown: kramdown
 kramdown:
   math_engine: mathjax
+
+sass:
+  style: compressed
 
 exclude:
   - .gitignore
