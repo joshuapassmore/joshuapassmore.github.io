@@ -38,7 +38,7 @@
 
     <div id="footer_wrap" class="outer">
       <footer class="inner">
-        <p>If you feel like getting in touch, then contact me via {{ site.contact | escape }} :-)</p>
+        <p> {{ site.contact | escape }} :-)</p>
         <p>
           &copy; {{ site.time | date: "%Y" }} {{ site.author | escape }}<br>
           <small>Website last updated: <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%-d %B %Y at %H:%M" }} SAST</time></small>
