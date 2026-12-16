@@ -31,34 +31,34 @@ permalink: /research/
 ### 2026
 
 - **09 December:** *An algebraic approach to compactness*, Workshop on Topology and Topological Groups [(WTTG2026)](https://sites.google.com/site/topolalgeb/home/conferences/wttg-2026), hosted at AIMS SA (Muizenberg)
-- **04 September:** *Binary coproducts of frames*, Topology for Tomorrow seminar.
-- **28 July:** *Revisiting the localic Kuratowski-Mrówka theorem*, Topology, Algebra, and Categories in Logic [(TACL)](https://iphils.uj.edu.pl/tacl/) Summer School and Conference, Kraków, Poland. [Slides (PDF)]({{ '/files/TACL_2026_slides.pdf' | relative_url }}).
+- **04 September:** *Binary coproducts of frames* [Abstract (PDF)]({{ '/files/2026-09-binary-coproducts-of-frames-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
+- **28 July:** *Revisiting the localic Kuratowski-Mrówka theorem* [Abstract (PDF)]({{ '/files/2026-07-tacl-localic-kuratowski-mrowka-abstract.pdf' | relative_url }}), Topology, Algebra, and Categories in Logic [(TACL)](https://iphils.uj.edu.pl/tacl/) Summer School and Conference, Kraków, Poland. [Slides (PDF)]({{ '/files/TACL_2026_slides.pdf' | relative_url }}).
 - **21 February:** *A Bourbaki-style proof of Tychonoff's theorem*, Topology for Tomorrow workshop, AIMS South Africa.
 
 ### 2025
 
 - **09 September:** *The Knaster-Tarski fixpoint theorem and its applications in set theory*, Departmental Seminar, UWC.
-- **15 August:** *Ideals and coherent frames: how ideals can be used to generate frames*, UJ Category Theory Seminar.
-- **14 August:** *Ideals and coherent frames: how ideals can be used to generate frames*, Wits Category Theory Seminar.
-- **13 June:** *Ideals and ideal lattices*, Topology for Tomorrow seminar.
-- **21 February:** *Nuclei and sublocales*, Topology for Tomorrow seminar.
+- **15 August:** *Ideals and coherent frames: how ideals can be used to generate frames* [Abstract (PDF)]({{ '/files/2025-08-ideals-and-coherent-frames-abstract.pdf' | relative_url }}), UJ Category Theory Seminar.
+- **14 August:** *Ideals and coherent frames: how ideals can be used to generate frames* [Abstract (PDF)]({{ '/files/2025-08-ideals-and-coherent-frames-abstract.pdf' | relative_url }}), Wits Category Theory Seminar.
+- **13 June:** *Ideals and ideal lattices* [Abstract (PDF)]({{ '/files/2025-06-ideals-and-ideal-lattices-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
+- **21 February:** *Nuclei and sublocales* [Abstract (PDF)]({{ '/files/2025-02-nuclei-and-sublocales-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
 - **14 February:** *Ideals and filters in lattices*, Topology for Tomorrow seminar.
 
 ### 2024
 
 - **12 December:** *The localic Kuratowski-Mrówka theorem*, Brümmer 90 Conference, UCT.
 - **06 December:** *The localic Kuratowski-Mrówka theorem*, South African Mathematical Society (SAMS) Congress, University of Pretoria.
-- **08 November:** *The Kuratowski-Mrówka theorem for frames and locales*, Topology for Tomorrow seminar.
+- **08 November:** *The Kuratowski-Mrówka theorem for frames and locales* [Abstract (PDF)]({{ '/files/2024-11-kuratowski-mrowka-for-frames-and-locales-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
 - **21 September:** *A first introduction to pointfree topology*, Analysis and Differential Equations with Applications Conference, University of KwaZulu-Natal.
-- **07 June:** *Adjoint functors and the adjunction between spaces and locales*, Topology for Tomorrow seminar.
+- **07 June:** *Adjoint functors and the adjunction between spaces and locales* [Abstract (PDF)]({{ '/files/2024-06-adjoint-functors-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
 
 ### 2023
 
-- **06 December:** *Freely generated frames, compactness and the strong Hausdorff property for locales*, SAMS Congress, University of Johannesburg.
-- **20 October:** *Sites, $C$-ideals and freely generated frames*, Topology for Tomorrow seminar.
-- **30 August:** *Sublocales of open-set lattices*, Topology for Tomorrow seminar.
-- **16 June:** *From subspaces to sublocales*, Topology for Tomorrow seminar.
-- **24 February:** *The relation between topological spaces and frames*, Topology for Tomorrow seminar.
+- **06 December:** *Freely generated frames, compactness and the strong Hausdorff property for locales* [Abstract (PDF)]({{ '/files/2023-12-sams-freely-generated-frames-abstract.pdf' | relative_url }}), SAMS Congress, University of Johannesburg.
+- **20 October:** *Sites, $C$-ideals and freely generated frames* [Abstract (PDF)]({{ '/files/2023-10-sites-and-c-ideals-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
+- **30 August:** *Sublocales of open-set lattices* [Abstract (PDF)]({{ '/files/2023-08-sublocales-of-open-set-lattices-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
+- **16 June:** *From subspaces to sublocales* [Abstract (PDF)]({{ '/files/2023-06-from-subspaces-to-sublocales-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
+- **24 February:** *The relation between topological spaces and frames* [Abstract (PDF)]({{ '/files/2023-02-topological-spaces-and-frames-abstract.pdf' | relative_url }}), Topology for Tomorrow seminar.
 
 ### Earlier presentations
 
